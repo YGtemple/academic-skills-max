@@ -6,6 +6,8 @@
 
 # academic-skills-max
 
+原创选型指南：YGtemple
+
 八个学术 AI 技能：遇到任务该选哪个，以及怎么把它们串起来。
 
 <sub>Skill · 选型指南</sub>

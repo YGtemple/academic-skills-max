@@ -6,6 +6,8 @@
 
 # academic-skills-max
 
+Original selection guide: YGtemple
+
 Which of eight academic AI skills to pick, and how to chain them.
 
 <sub>Skill · selection guide</sub>

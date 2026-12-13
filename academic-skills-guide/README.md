@@ -1,5 +1,7 @@
 # 📚 论文撰写技能体系 · 整合使用指南
 
+原创选型指南：YGtemple
+
 > 一套覆盖「从想法萌芽到投稿交付」全链路的 AI 论文工作流指南。帮你在任何一个论文工作阶段，都能准确判断 **先用哪个技能、再用哪个、最后用哪个**。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
