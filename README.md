@@ -1,41 +1,28 @@
-<div align="right">
+# 学术技能选用与串联指南
 
-**[English](README.md)** · [简体中文](README.zh-CN.md)
+我把学术任务中容易混淆的技能用途整理成一份选择指南，方便从要解决的问题出发，决定先用哪个技能、再接哪一步。
 
-</div>
+## 从这里开始
 
-# academic-skills-max
+| 文件或目录 | 内容 |
+| --- | --- |
+| [academic-skills-guide/README.md](academic-skills-guide/README.md) | 指南入口 |
+| [academic-skills-guide/docs/01-skill-overview.md](academic-skills-guide/docs/01-skill-overview.md) | 技能概览 |
+| [academic-skills-guide/docs/02-decision-tree.md](academic-skills-guide/docs/02-decision-tree.md) | 选择决策树 |
+| [academic-skills-guide/docs/03-workflows.md](academic-skills-guide/docs/03-workflows.md) | 任务工作流 |
+| [academic-skills-guide/docs/04-comparison.md](academic-skills-guide/docs/04-comparison.md) | 技能对比 |
+| [academic-skills-guide/docs/05-cheatsheet.md](academic-skills-guide/docs/05-cheatsheet.md) | 速查表 |
+| [academic-skills-guide/docs/06-notes.md](academic-skills-guide/docs/06-notes.md) | 补充说明 |
+| [academic-skills-guide/LICENSE](academic-skills-guide/LICENSE) | 许可 |
 
-Original selection guide: YGtemple
+## 使用方法
 
-Which of eight academic AI skills to pick, and how to chain them.
+先读指南入口，再按自己的文献、分析或写作任务查决策树。需要组合使用时，按照工作流确认输入、顺序与每一步的输出。
 
-<sub>Skill · selection guide</sub>
+## 当前状态
 
----
+这里提供选择和串联方法，根目录没有独立可安装的 SKILL.md。具体技能的安装与依赖需要回到指南引用的对应项目确认。
 
-## The problem it solves
+## 参考与许可
 
-AI skill packs contain many skills that overlap. Picking the right one for a task, and knowing the order in which to run several, is itself a skill — and most packs leave it to the user.
-
-This one makes the selection explicit rather than implied.
-
-## What it does
-
-- **Selection guidance** — for each kind of task, which of the eight skills fits
-- **Chaining** — when a task needs two or more, the recommended order and why
-
-## The eight skills
-
-The catalogue covers academic tasks: literature handling, citation, analysis, summarising and related writing steps. The selection guide names which one applies where, so you do not have to remember the whole catalogue to choose.
-
-## Layout
-
-```
-SKILL.md    the selection and chaining logic
-references/ supporting detail for the decisions
-```
-
-## License
-
-MIT
+指南涉及的技能名称与来源以正文链接为准；我在这里整理选用逻辑与工作流。
